@@ -1,0 +1,8 @@
+{
+  "name": "Remix: School Gradebook",
+  "description": "An elegant school student report management app to view term and public exam marks, download PDF reports, and modify marks on a password-secured portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
